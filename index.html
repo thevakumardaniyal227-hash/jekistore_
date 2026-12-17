@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JEKI STORE - Fresh groceries, everyday essentials and convenient store pickup.">
+  <title>JEKI STORE | Freshness for Every Day</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="announcement">Fresh picks. Fair prices. Easy store pickup. <span>Open daily · 8:00 AM – 8:00 PM</span></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="JEKI STORE home">
+        <span class="brand-mark">J</span><span class="brand-name">JEKI<span>STORE</span><small>FRESHNESS FOR EVERY DAY</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a class="active" href="#home">Home</a><a href="#categories">Categories</a><a href="#products">Shop</a><a href="#about">About</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">☾</button>
+        <button class="cart-button" id="openCart" aria-label="Open shopping cart">Cart <span id="cartCount">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> YOUR NEIGHBOURHOOD GROCERY STORE</div>
+          <h1>Good food.<br><em>Good days.</em></h1>
+          <p>Bring home the freshest everyday essentials, handpicked for your kitchen and your family.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#products">Shop groceries <span>↗</span></a><a class="text-link" href="#about">Discover JEKI STORE <span>→</span></a></div>
+          <div class="hero-trust"><div class="trust-avatars"><span>🥬</span><span>🍎</span><span>🥛</span></div><div><strong>Fresh choices, every day</strong><small>Quality essentials for your home</small></div></div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-photo"></div>
+          <div class="floating-note"><span class="note-icon">✦</span><div><strong>Picked with care</strong><small>Freshness you can trust</small></div></div>
+          <div class="hero-sticker">FRESH<br><b>DAILY</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefit-strip">
+      <div class="container benefits">
+        <div><span>✿</span><p><strong>Fresh selection</strong><small>Everyday grocery essentials</small></p></div>
+        <div><span>⌂</span><p><strong>Easy store pickup</strong><small>Order online, collect in store</small></p></div>
+        <div><span>♡</span><p><strong>Friendly service</strong><small>Here for your neighbourhood</small></p></div>
+      </div>
+    </section>
+
+    <section class="section container" id="categories">
+      <div class="section-heading"><div><div class="eyebrow">SHOP BY CATEGORY</div><h2>Find your <em>favourites.</em></h2></div><p>All the little things that make<br>your home feel complete.</p></div>
+      <div class="category-grid">
+        <button class="category-card cat-1" data-category="Fruits"><span class="cat-emoji">🍊</span><span><strong>Fruits</strong><small>Fresh & juicy</small></span><b>↗</b></button>
+        <button class="category-card cat-2" data-category="Vegetables"><span class="cat-emoji">🥦</span><span><strong>Vegetables</strong><small>Goodness from nature</small></span><b>↗</b></button>
+        <button class="category-card cat-3" data-category="Dairy"><span class="cat-emoji">🥛</span><span><strong>Dairy & Eggs</strong><small>Daily essentials</small></span><b>↗</b></button>
+        <button class="category-card cat-4" data-category="Pantry"><span class="cat-emoji">🌾</span><span><strong>Pantry</strong><small>Stock up & save</small></span><b>↗</b></button>
+      </div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="container">
+        <div class="section-heading product-heading"><div><div class="eyebrow">A LITTLE GOODNESS</div><h2>Popular <em>right now.</em></h2></div><a class="text-link" href="#products" id="showAll">View all products <span>→</span></a></div>
+        <div class="shop-toolbar">
+          <div class="filter-list" id="filters">
+            <button class="filter-chip selected" data-filter="All">All products</button><button class="filter-chip" data-filter="Fruits">Fruits</button><button class="filter-chip" data-filter="Vegetables">Vegetables</button><button class="filter-chip" data-filter="Dairy">Dairy</button><button class="filter-chip" data-filter="Pantry">Pantry</button>
+          </div>
+          <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search groceries..." aria-label="Search products"></label>
+        </div>
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+        <p class="empty-state" id="emptyState" hidden>No products found. Try another search.</p>
+      </div>
+    </section>
+
+    <section class="pickup-banner container">
+      <div class="pickup-icon">⌂</div><div><div class="eyebrow">SIMPLE & CONVENIENT</div><h2>Your order. Your time.</h2><p>Place your order online, then collect it from JEKI STORE. Pay at the store when you pick up.</p></div><a href="#products" class="btn btn-light">Start shopping <span>↗</span></a>
+    </section>
+
+    <section class="section about-section container" id="about">
+      <div class="about-image"><div class="about-image-inner"></div><div class="about-badge">GOOD FOOD<br><b>GOOD MOOD</b></div></div>
+      <div class="about-copy"><div class="eyebrow">A STORE THAT FEELS LIKE HOME</div><h2>Everyday shopping,<br><em>made a little better.</em></h2><p>At JEKI STORE, we believe good everyday food should be easy to find. We bring together grocery essentials and fresh favourites to help make your daily shopping simple.</p><p>Browse online, choose what you need, and collect your order from our store. It is that simple.</p><a href="#contact" class="text-link">Get in touch <span>→</span></a></div>
+    </section>
+
+    <section class="contact-section" id="contact"><div class="container contact-inner"><div><div class="eyebrow">WE'RE HAPPY TO HELP</div><h2>Have a question?</h2><p>We would love to hear from you. Contact our store for product and pickup enquiries.</p></div><div class="contact-card"><span>✉</span><div><small>EMAIL</small><strong>hello@jekistore.com</strong></div><span>→</span></div></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-top"><a class="brand footer-brand" href="#home"><span class="brand-mark">J</span><span class="brand-name">JEKI<span>STORE</span><small>FRESHNESS FOR EVERY DAY</small></span></a><p>Good food. Good days. Your neighbourhood grocery store.</p><div class="footer-links"><a href="#home">Home</a><a href="#products">Shop</a><a href="#about">About</a><a href="#contact">Contact</a></div></div><div class="container footer-bottom"><span>© <span id="year"></span> JEKI STORE. All rights reserved.</span><span>Online order · Store pickup · Pay at store</span></div></footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-header"><div><small>YOUR BASKET</small><h2>Shopping cart</h2></div><button class="close-btn" id="closeCart" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer"><div class="subtotal-row"><span>Subtotal</span><strong id="cartSubtotal">Rs. 0.00</strong></div><p class="pickup-reminder">⌂ Store pickup only · Pay at store</p><button class="btn btn-primary checkout-btn" id="checkoutBtn">Continue to pickup <span>→</span></button><small class="secure-note">No online payment required.</small></div>
+  </aside>
+
+  <div class="modal-backdrop" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="checkout-modal"><button class="close-btn modal-close" id="closeCheckout" aria-label="Close checkout">×</button><div class="eyebrow">ALMOST THERE</div><h2 id="checkoutTitle">Arrange your pickup.</h2><p class="modal-intro">Enter your details so we can prepare your order.</p>
+      <form id="checkoutForm">
+        <label>Full name<input name="customerName" type="text" required minlength="2" placeholder="Your name"></label>
+        <label>Phone number<input name="phone" type="tel" required pattern="[0-9+ ()-]{7,16}" placeholder="Your contact number"></label>
+        <label>Pickup date<input name="pickupDate" id="pickupDate" type="date" required></label>
+        <label>Pickup time<select name="pickupTime" required><option value="">Choose a time</option><option>09:00 AM – 11:00 AM</option><option>11:00 AM – 01:00 PM</option><option>02:00 PM – 04:00 PM</option><option>04:00 PM – 06:00 PM</option><option>06:00 PM – 08:00 PM</option></select></label>
+        <div class="payment-info"><span>✓</span><div><strong>Pay at JEKI STORE</strong><small>Store pickup only. Payment is made at the store when you collect your order.</small></div></div>
+        <button class="btn btn-primary form-submit" type="submit">Place pickup order <span>→</span></button>
+      </form>
+      <div class="order-success" id="orderSuccess" hidden><div class="success-icon">✓</div><h3>Pickup request received!</h3><p id="successMessage"></p><button class="btn btn-primary" id="finishOrder">Continue shopping</button></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
